@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "frontcierge": {
+      "type": "http",
+      "url": "https://frontcierge.com/mcp/panel"
+    }
+  },
+  "mcp_servers": {
+    "frontcierge": {
+      "url": "https://frontcierge.com/mcp/panel"
+    }
+  }
+}
