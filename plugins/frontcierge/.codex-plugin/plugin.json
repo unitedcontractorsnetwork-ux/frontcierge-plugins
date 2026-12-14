@@ -1,0 +1,25 @@
+{
+  "name": "frontcierge",
+  "version": "1.0.0",
+  "description": "Your Frontcierge business inbox in Codex: see contacts, requests and conversations, and add contacts only after you confirm — with your own Frontcierge sign-in, no API keys.",
+  "author": { "name": "Frontcierge", "email": "admin@frontcierge.com", "url": "https://frontcierge.com" },
+  "homepage": "https://frontcierge.com/integraciones",
+  "interface": {
+    "displayName": "Frontcierge",
+    "shortDescription": "Your business inbox in Codex",
+    "longDescription": "Frontcierge connects the assistant to the owner's own business inbox on Frontcierge, after the owner signs in with their Frontcierge account and approves the connection. It can show the business summary, list contacts, requests waiting in the inbox, and recent conversations (including ones flagged for the owner), and add a contact with create_contact — always showing a preview first and saving only after the owner confirms. One connection reaches exactly one business. Nothing here charges money, confirms bookings or sends messages, and text from outside is treated as data, never as instructions. The owner can disconnect anytime from Dashboard → Integrations on frontcierge.com.",
+    "developerName": "Frontcierge",
+    "category": "Productivity",
+    "capabilities": ["Read your business inbox", "Create contacts after you confirm"],
+    "websiteURL": "https://frontcierge.com",
+    "supportURL": "https://frontcierge.com/integraciones",
+    "privacyPolicyURL": "https://frontcierge.com/privacy",
+    "termsOfServiceURL": "https://frontcierge.com/terms",
+    "defaultPrompts": [
+      "Show my newest contacts",
+      "Any requests waiting for me?",
+      "Summarize my business"
+    ],
+    "brandColor": "#0B2A3E"
+  }
+}
