@@ -1,0 +1,7 @@
+{
+  "name": "frontcierge",
+  "version": "1.0.0",
+  "description": "Your Frontcierge business inbox in Claude Code: see contacts, requests and conversations, and add contacts only after you confirm — with your own Frontcierge sign-in, no API keys.",
+  "author": { "name": "Frontcierge", "email": "admin@frontcierge.com" },
+  "homepage": "https://frontcierge.com/integraciones"
+}
