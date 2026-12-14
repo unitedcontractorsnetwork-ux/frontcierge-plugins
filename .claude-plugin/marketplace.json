@@ -1,0 +1,11 @@
+{
+  "name": "frontcierge",
+  "owner": { "name": "Frontcierge", "email": "admin@frontcierge.com" },
+  "plugins": [
+    {
+      "name": "frontcierge",
+      "source": "./plugins/frontcierge",
+      "description": "Your Frontcierge business inbox in Claude Code: contacts, requests and conversations, connected with your own Frontcierge sign-in."
+    }
+  ]
+}
